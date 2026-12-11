@@ -1,7 +1,7 @@
 {
   "name": "runlocal",
   "interface": {
-    "displayName": "Runlocal"
+    "displayName": "RunLocal"
   },
   "plugins": [
     {

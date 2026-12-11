@@ -1,12 +1,13 @@
 {
   "name": "runlocal",
-  "version": "2.1.0",
-  "description": "Sign in to Runlocal and use its HTTP API from a coding agent.",
+  "version": "2.1.1",
+  "description": "Use your coding agent with RunLocal to prepare and submit requests to port and optimize your Physical AI stack for edge compute.",
   "author": {
-    "name": "Runlocal"
+    "name": "RunLocal"
   },
   "homepage": "https://www.runlocal.ai/docs/agents",
   "repository": "https://github.com/neuralize-ai/runlocal-agent-plugins",
+  "icon": "./assets/runlocal-mark.svg",
   "skills": [
     "./skills/"
   ]

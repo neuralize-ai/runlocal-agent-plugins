@@ -1,27 +1,30 @@
 {
   "name": "runlocal",
-  "version": "2.1.0",
-  "description": "Sign in to Runlocal and use its HTTP API from a coding agent.",
+  "version": "2.1.1",
+  "description": "Use your coding agent with RunLocal to prepare and submit requests to port and optimize your Physical AI stack for edge compute.",
   "author": {
-    "name": "Runlocal"
+    "name": "RunLocal"
   },
   "homepage": "https://www.runlocal.ai/docs/agents",
   "repository": "https://github.com/neuralize-ai/runlocal-agent-plugins",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Runlocal",
-    "shortDescription": "Sign in to Runlocal and use its API.",
-    "longDescription": "Help your coding agent sign in to Runlocal, keep its API key safe, and find the Runlocal HTTP API. Private weights stay in your environment.",
-    "developerName": "Runlocal",
+    "displayName": "RunLocal",
+    "shortDescription": "Port Physical AI to the edge",
+    "longDescription": "RunLocal ports and optimizes your Physical AI stack for your target edge hardware. The plugin helps your coding agent sign in, discover the RunLocal tools, and follow the RunLocal guide to prepare and review a Request Package locally. Through RunLocal, you can validate and submit the package, track the request, and retrieve optimized code and artifacts for local integration and validation.\n\nThe skill directs your agent to keep trained weights and other private values in your environment and ask before uploading. Remote validation also sends request data to RunLocal. Review the package before sending it. Graphs, metadata, and sample inputs can contain sensitive information.",
+    "developerName": "RunLocal",
     "category": "Developer Tools",
     "capabilities": [
-      "Runlocal sign-in",
+      "RunLocal sign-in",
       "API key setup",
-      "API discovery"
+      "API discovery",
+      "Request Package preparation"
     ],
     "defaultPrompt": [
-      "Sign in to Runlocal and find its API."
+      "Help me prepare and review a RunLocal Request Package for this workload. Ask before sending project data."
     ],
-    "websiteURL": "https://www.runlocal.ai/docs/agents"
+    "websiteURL": "https://www.runlocal.ai/docs/agents",
+    "logo": "./assets/runlocal-mark.svg",
+    "composerIcon": "./assets/runlocal-mark.svg"
   }
 }
