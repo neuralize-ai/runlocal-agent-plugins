@@ -1,7 +1,9 @@
-# Runlocal agent plugins
+# RunLocal agent plugins
 
-Let Codex or Claude Code sign in to Runlocal and use its HTTP API from your ML
-codebase. Private weights stay in your environment.
+Use Codex or Claude Code with the RunLocal platform to port and optimize your
+Physical AI stack for edge compute. Sign in and follow the RunLocal guide to
+prepare and review a Request Package locally. See
+[what data goes to RunLocal](plugins/runlocal/README.md#what-data-goes-to-runlocal).
 
 ## Install
 
@@ -19,14 +21,15 @@ For Claude Code, run inside Claude:
 /plugin install runlocal@runlocal
 ```
 
-Start a new agent session in your ML project and ask for the Runlocal task. You
-can also invoke `$runlocal` in Codex or `/runlocal:runlocal` in Claude Code.
+Start a new agent session in your ML project and ask for a Request Package.
 
-The plugin needs no Runlocal CLI, Python package, MCP server, or background
-hook. The skill tells the agent how to sign in and find the API. After the
-sign-in, the API gives the steps of the work.
+> Help me prepare and review a RunLocal Request Package for this workload. Ask before sending project data.
 
-See the [Runlocal docs](https://www.runlocal.ai/docs/agents).
+You can also invoke `$runlocal` in Codex or `/runlocal:runlocal` in Claude Code.
+The skill tells the agent how to sign in, find the API, and use the optional
+`rlx` CLI. The RunLocal guide provides the workflow after sign-in.
+
+See the [RunLocal docs](https://www.runlocal.ai/docs/agents).
 
 ## Update
 
@@ -46,6 +49,8 @@ In Claude Code, use `/plugin marketplace update runlocal`, then
 plugins/runlocal/
   .codex-plugin/plugin.json      --> Codex metadata
   .claude-plugin/plugin.json     --> Claude metadata
+  assets/runlocal-mark.svg       --> shared listing icon
+  README.md                      --> listing and data handling
   skills/runlocal/SKILL.md       --> sign-in and API discovery
 ```
 
